@@ -14,6 +14,15 @@
       <itunes:category text="Hinduism"/>
     </itunes:category>
     <item>
+      <title>The balanced life</title>
+      <description>Core Question: </description>
+      <pubDate>Sun, 29 Nov 2026 20:50:04 +0000</pubDate>
+      <enclosure url="https://2003skau-art.github.io/philosophy-podcast/episodes/gita-6-17.mp3" length="7934112" type="audio/mpeg"/>
+      <guid isPermaLink="false">gita-6-17</guid>
+      <itunes:duration>1322</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Words that do not wound</title>
       <description>Core Question: </description>
       <pubDate>Sat, 28 Nov 2026 20:30:20 +0000</pubDate>
